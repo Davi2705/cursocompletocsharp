@@ -1,0 +1,33 @@
+C:\Users\david\Desktop\Curso_Csharp\CursoCSharp\bin\Debug\net8.0\CursoCSharp.exe
+C:\Users\david\Desktop\Curso_Csharp\CursoCSharp\bin\Debug\net8.0\CursoCSharp.deps.json
+C:\Users\david\Desktop\Curso_Csharp\CursoCSharp\bin\Debug\net8.0\CursoCSharp.runtimeconfig.json
+C:\Users\david\Desktop\Curso_Csharp\CursoCSharp\bin\Debug\net8.0\CursoCSharp.dll
+C:\Users\david\Desktop\Curso_Csharp\CursoCSharp\bin\Debug\net8.0\CursoCSharp.pdb
+C:\Users\david\Desktop\Curso_Csharp\CursoCSharp\obj\Debug\net8.0\CursoCSharp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\david\Desktop\Curso_Csharp\CursoCSharp\obj\Debug\net8.0\CursoCSharp.AssemblyInfoInputs.cache
+C:\Users\david\Desktop\Curso_Csharp\CursoCSharp\obj\Debug\net8.0\CursoCSharp.AssemblyInfo.cs
+C:\Users\david\Desktop\Curso_Csharp\CursoCSharp\obj\Debug\net8.0\CursoCSharp.csproj.CoreCompileInputs.cache
+C:\Users\david\Desktop\Curso_Csharp\CursoCSharp\obj\Debug\net8.0\CursoCSharp.dll
+C:\Users\david\Desktop\Curso_Csharp\CursoCSharp\obj\Debug\net8.0\refint\CursoCSharp.dll
+C:\Users\david\Desktop\Curso_Csharp\CursoCSharp\obj\Debug\net8.0\CursoCSharp.pdb
+C:\Users\david\Desktop\Curso_Csharp\CursoCSharp\obj\Debug\net8.0\CursoCSharp.genruntimeconfig.cache
+C:\Users\david\Desktop\Curso_Csharp\CursoCSharp\obj\Debug\net8.0\ref\CursoCSharp.dll
+C:\Users\david\Desktop\Curso_Csharp\Novo curso CSharp\CursoCSharp\bin\Debug\net8.0\CursoCSharp.exe
+C:\Users\david\Desktop\Curso_Csharp\Novo curso CSharp\CursoCSharp\bin\Debug\net8.0\CursoCSharp.deps.json
+C:\Users\david\Desktop\Curso_Csharp\Novo curso CSharp\CursoCSharp\bin\Debug\net8.0\CursoCSharp.runtimeconfig.json
+C:\Users\david\Desktop\Curso_Csharp\Novo curso CSharp\CursoCSharp\bin\Debug\net8.0\CursoCSharp.dll
+C:\Users\david\Desktop\Curso_Csharp\Novo curso CSharp\CursoCSharp\bin\Debug\net8.0\CursoCSharp.pdb
+C:\Users\david\Desktop\Curso_Csharp\Novo curso CSharp\CursoCSharp\obj\Debug\net8.0\CursoCSharp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\david\Desktop\Curso_Csharp\Novo curso CSharp\CursoCSharp\obj\Debug\net8.0\CursoCSharp.AssemblyInfoInputs.cache
+C:\Users\david\Desktop\Curso_Csharp\Novo curso CSharp\CursoCSharp\obj\Debug\net8.0\CursoCSharp.AssemblyInfo.cs
+C:\Users\david\Desktop\Curso_Csharp\Novo curso CSharp\CursoCSharp\obj\Debug\net8.0\CursoCSharp.csproj.CoreCompileInputs.cache
+C:\Users\david\Desktop\Curso_Csharp\Novo curso CSharp\CursoCSharp\obj\Debug\net8.0\CursoCSharp.dll
+C:\Users\david\Desktop\Curso_Csharp\Novo curso CSharp\CursoCSharp\obj\Debug\net8.0\refint\CursoCSharp.dll
+C:\Users\david\Desktop\Curso_Csharp\Novo curso CSharp\CursoCSharp\obj\Debug\net8.0\CursoCSharp.pdb
+C:\Users\david\Desktop\Curso_Csharp\Novo curso CSharp\CursoCSharp\obj\Debug\net8.0\CursoCSharp.genruntimeconfig.cache
+C:\Users\david\Desktop\Curso_Csharp\Novo curso CSharp\CursoCSharp\obj\Debug\net8.0\ref\CursoCSharp.dll
+C:\Users\david\Desktop\Curso_Csharp\Novo curso CSharp\CursoCSharp\obj\Debug\net8.0\CursoCSharp.sourcelink.json
+C:\Users\david\Desktop\Curso_Csharp\Novo curso CSharp\CursoCSharp\bin\Debug\net8.0\Encapsulamento.dll
+C:\Users\david\Desktop\Curso_Csharp\Novo curso CSharp\CursoCSharp\bin\Debug\net8.0\Encapsulamento.pdb
+C:\Users\david\Desktop\Curso_Csharp\Novo curso CSharp\CursoCSharp\obj\Debug\net8.0\CursoCSharp.csproj.AssemblyReference.cache
+C:\Users\david\Desktop\Curso_Csharp\Novo curso CSharp\CursoCSharp\obj\Debug\net8.0\CursoCSh.88BC1E5B.Up2Date

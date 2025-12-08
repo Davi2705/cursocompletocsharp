@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\david\\Desktop\\Curso_Csharp\\Novo curso CSharp\\CursoCSharp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A37911C3-5226-4243-B309-C6F91B1C2F62}|CursoCSharp.csproj|c:\\users\\david\\desktop\\curso_csharp\\novo curso csharp\\cursocsharp\\metodosefuncoes\\metodosdeextensao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A37911C3-5226-4243-B309-C6F91B1C2F62}|CursoCSharp.csproj|solutionrelative:metodosefuncoes\\metodosdeextensao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A37911C3-5226-4243-B309-C6F91B1C2F62}|CursoCSharp.csproj|c:\\users\\david\\desktop\\curso_csharp\\novo curso csharp\\cursocsharp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A37911C3-5226-4243-B309-C6F91B1C2F62}|CursoCSharp.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MetodosDeExtensao.cs",
+              "DocumentMoniker": "C:\\Users\\david\\Desktop\\Curso_Csharp\\Novo curso CSharp\\CursoCSharp\\MetodosEFuncoes\\MetodosDeExtensao.cs",
+              "RelativeDocumentMoniker": "MetodosEFuncoes\\MetodosDeExtensao.cs",
+              "ToolTip": "C:\\Users\\david\\Desktop\\Curso_Csharp\\Novo curso CSharp\\CursoCSharp\\MetodosEFuncoes\\MetodosDeExtensao.cs",
+              "RelativeToolTip": "MetodosEFuncoes\\MetodosDeExtensao.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAABsAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T01:08:18.77Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\david\\Desktop\\Curso_Csharp\\Novo curso CSharp\\CursoCSharp\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\david\\Desktop\\Curso_Csharp\\Novo curso CSharp\\CursoCSharp\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAAAFkAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T23:56:57.243Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
