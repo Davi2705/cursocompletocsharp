@@ -21,12 +21,12 @@ namespace CursoCSharp.ClassesEMetodos
 
         public int Multiplicar(int a, int b)
         {
-            return a * b;
+            return (a * b);
         }
 
         public int Dividir( int a, int b)
         {
-            return a / b;
+            return (a / b);
         }
     }
 
@@ -44,7 +44,7 @@ namespace CursoCSharp.ClassesEMetodos
 
         public CalculadoraCadeia Multiplicar(int a)
         {
-            memoria *= 0;
+            memoria *= a;
             return this;
         }
 
@@ -59,6 +59,11 @@ namespace CursoCSharp.ClassesEMetodos
             Console.WriteLine(memoria);
             return this;
         }
+
+        public int Resultado()
+        {
+            return memoria;
+        }
     }
 
     class MetodosComRetorno
@@ -72,6 +77,13 @@ namespace CursoCSharp.ClassesEMetodos
             Console.WriteLine(calculadoraComum.Subtrair(2, 7));
             Console.WriteLine(calculadoraComum.Multiplicar(4,4));
             Console.WriteLine(calculadoraComum.Dividir(10,5));
+
+            var calculadoraCadeia = new CalculadoraCadeia();
+            calculadoraCadeia.Somar(3).Multiplicar(3).Imprimir()
+                .Limpar().Imprimir();
+
+            resultado = calculadoraCadeia.Somar(3).Multiplicar(2).Resultado();
+            Console.WriteLine(resultado);
         }
     }
 }

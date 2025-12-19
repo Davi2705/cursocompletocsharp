@@ -5,6 +5,12 @@ using System.Collections.Generic;
 using CursoCSharp.Fundamentos;
 using CursoCSharp.EstruturasDeControle;
 using CursoCSharp.ClassesEMetodos;
+using CursoCSharp.Colecoes;
+using CursoCSharp.OO;
+using CursoCSharp.MetodosEFuncoes;
+using CursoCSharp.Excecoes;
+using CursoCSharp.Api;
+using CursoCSharp.TopicosAvancados;
 
 namespace CursoCSharp {
     class Program {
@@ -39,9 +45,71 @@ namespace CursoCSharp {
                 {"Usando Continue - Estruturas de Controle", UsandoContinue.Executar},
 
                 // Classes e Métodos
-                {"Membros - Classes e Metodos", Membros.Executar},
-                {"Construtures - Classes e Metodos", Construtores.Executar},
-                {"Metodos Com Retornos - Classes e Metodos", MetodosComRetorno.Executar},
+                {"Membros - Classes e Métodos", Membros.Executar},
+                {"Construtures - Classes e Métodos", Construtores.Executar},
+                {"Metodos Com Retornos - Classes e Métodos", MetodosComRetorno.Executar},
+                {"Metodos Estáticos - Classes e Métodos", MetodosEstaticos.Executar},
+                {"Atributos Estáticos - Classes e Métodos", AtributosEstaticos.Executar},
+                {"Desafio Atributo - Classes e Métodos", DesafioAtributo.Executar},
+                {"Params - Classes e Métodos", Params.Executar},
+                {"Parametros Nomeados - Classes e Métodos", ParametrosNomeados.Executar},
+                {"Get Set - Classes e Métodos", GetSet.Executar},
+                {"Props - Classes e Métodos", Props.Executar},
+                {"Readonly - Classes e Métodos", Readonly.Executar},
+                {"Enum - Classes e Métodos", ExemploEnum.Executar},
+                {"Struct - Classes e Métodos", ExemploStruct.Executar},
+                {"Struct Vs Classe - Classes e Métodos", StructVsClasse.Executar},
+                {"Valor Vs Referência - Classes e Métodos", ValorVsReferencia.Executar},
+                {"Parametros Por Referência - Classes e Métodos", ParametrosPorReferencia.Executar},
+                {"Parâmetro com valor Padrão - Classes e Métodos", ParametroPadrao.Executar},
+                
+                // Coleções 
+                {"Array - Coleções", Colecoes.Array.Executar},
+                {"List - Coleções", ColecoesList.Executar},
+                {"Array List - Coleções", ColecoesArrayList.Executar},
+                {"Set - Coleções", ColecoesSet.Executar},
+                {"Queue - Coleções", ColecoesQueue.Executar},
+                {"Igualdade - Coleções", Igualdade.Executar},
+                {"Stack - Coleções", ColecoesStack.Executar},
+                {"Dictionary - Coleções", ColecoesDictionary.Executar},
+                
+                // OO
+                {"Herança - OO", Heranca.Executar},
+                {"Construtor This - OO", ConstrutorThis.Executar},
+                {"Encapsulamento - OO", OO.Encapsulamento.Executar},
+                {"Polimorfismo - OO", Polimorfismo.Executar},
+                {"Abstract - OO", Abstract.Executar},
+                {"Interface - OO", Interface.Executar},
+                {"Sealed - OO", Sealed.Executar},
+
+                // Métodos e Funções 
+                {"Exemplo Lambda - Métodos e Funções", ExemploLambda.Executar },
+                {"Lambda Como Delegates - Métodos e Funções", LambdasDelegate.Executar },
+                {"Usando Delegates - Métodos e Funções", UsandoDelegates.Executar },
+                {"Delegates Como Função Anonima - Métodos e Funções", DelegateFunAnonima.Executar },
+                {"Delegates Como Parâmetros - Métodos e Funções", DelegatesComoParametros.Executar },
+                {"Métodos de Extensão - Métodos e Funções", MetodosDeExtensao.Executar },
+
+                // Exceções 
+                {"Primeira Execesão - Execeções", PrimeiraExcecao.Executar },
+                {"Exceções Personalizadas - Execeções", ExcecoesPersonalizadas.Executar },
+                
+                // Api
+                {"Primeiro Arquivo - Usando Api", PrimeiroArquivo.Executar },
+                {"Lendo Arquivos - Usando Api", LendoArquivos.Executar },
+                {"Exemplo FileInfo - Usando Api", ExemploFileInfo.Executar },
+                {"Diretórios - Usando Api", Diretorios.Executar },
+                {"Exemplo DirectoryInfo - Usando Api", ExemploDirectoryInfo.Executar },
+                {"Exemplo Path - Usando Api", ExemploPath.Executar },
+                {"ExemplO DateTime - Usando Api", ExemploDateTime.Executar },
+                {"ExemplO Timespan - Usando Api", ExemploTimeSpan.Executar },
+                
+                // Topicos Avançados
+                {"LINQ #1 - Tópicos Avançados", LINQ1.Executar },
+                {"LINQ #2 - Tópicos Avançados", LINQ2.Executar },
+                {"Nullables - Tópicos Avançados", Nullables.Executar },
+                {"Dynamics - Tópicos Avançados", Dynamics.Executar },
+                {"Genéricos - Tópicos Avançados", Genericos.Executar },
 
             });
 
